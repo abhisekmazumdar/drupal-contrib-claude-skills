@@ -1,5 +1,7 @@
 # drupal-claude-skills
 
+> **Moved.** This toolkit now lives in [somu-kit](https://github.com/abhisekmazumdar/somu-kit). Install with `npx github:abhisekmazumdar/somu-kit`. This repo is archived; the old command still installs the last version from here.
+
 [![CI](https://github.com/abhisekmazumdar/drupal-contrib-claude-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/abhisekmazumdar/drupal-contrib-claude-skills/actions/workflows/ci.yml)
 
 A shared Drupal contribution toolkit for Claude Code and Codex. Install it into your Drupal workspace to investigate issues, review merge requests, push fixes to an MR for you to review, run independent tests, and keep issue records across sessions.
